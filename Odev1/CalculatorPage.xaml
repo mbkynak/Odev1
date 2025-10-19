@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev1.CalculatorPage"
+             Title="Standart Hesap Makinesi"
+             BackgroundColor="#F8FAFF">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+
+        
+        <Label x:Name="lblHistory"
+               Text=""
+               TextColor="#666666"
+               FontSize="16"
+               HorizontalOptions="End" />
+
+        
+        <Border BackgroundColor="White"
+                Stroke="#E1E8F0"
+                StrokeThickness="2"
+                StrokeShape="RoundRectangle 20"
+                Padding="25,20"
+                HeightRequest="120">
+            <Entry x:Name="cScreen"
+                   Text="0"
+                   FontSize="42"
+                   TextColor="#1A3365"
+                   HorizontalTextAlignment="End"
+                   BackgroundColor="Transparent"
+                   IsReadOnly="True" />
+        </Border>
+
+     
+        <Grid RowDefinitions="60,60,60,60,60,60"
+              ColumnDefinitions="*,*,*,*"
+              ColumnSpacing="10"
+              RowSpacing="10">
+
+           
+            <Button Grid.Row="0" Grid.Column="0" Text="C" BackgroundColor="#FF6B6B" TextColor="White" CornerRadius="15" FontSize="16" Clicked="ClearClicked"/>
+            <Button Grid.Row="0" Grid.Column="1" Text="±" BackgroundColor="#45B7D1" TextColor="White" CornerRadius="15" FontSize="16" Clicked="ScientificFuncClicked"/>
+            <Button Grid.Row="0" Grid.Column="2" Text="%" BackgroundColor="#45B7D1" TextColor="White" CornerRadius="15" FontSize="16" Clicked="ScientificFuncClicked"/>
+            <Button Grid.Row="0" Grid.Column="3" Text="÷" BackgroundColor="#2E86AB" TextColor="White" CornerRadius="15" FontSize="18" Clicked="OperatorClicked"/>
+
+            <Button Grid.Row="1" Grid.Column="0" Text="7" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="1" Grid.Column="1" Text="8" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="1" Grid.Column="2" Text="9" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="1" Grid.Column="3" Text="×" BackgroundColor="#2E86AB" TextColor="White" CornerRadius="15" FontSize="18" Clicked="OperatorClicked"/>
+
+
+            <Button Grid.Row="2" Grid.Column="0" Text="4" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="2" Grid.Column="1" Text="5" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="2" Grid.Column="2" Text="6" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="2" Grid.Column="3" Text="−" BackgroundColor="#2E86AB" TextColor="White" CornerRadius="15" FontSize="18" Clicked="OperatorClicked"/>
+
+            <Button Grid.Row="3" Grid.Column="0" Text="1" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="3" Grid.Column="1" Text="2" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="3" Grid.Column="2" Text="3" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="3" Grid.Column="3" Text="+" BackgroundColor="#2E86AB" TextColor="White" CornerRadius="15" FontSize="18" Clicked="OperatorClicked"/>
+
+            <Button Grid.Row="4" Grid.Column="0" Grid.ColumnSpan="2" Text="0" BackgroundColor="#E3F2FD" TextColor="#1565C0" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="4" Grid.Column="2" Text="." BackgroundColor="#45B7D1" TextColor="White" CornerRadius="15" FontSize="18" Clicked="NumClicked"/>
+            <Button Grid.Row="4" Grid.Column="3" Text="=" BackgroundColor="#1A5F7A" TextColor="White" CornerRadius="15" FontSize="20" Clicked="EqualClicked"/>
+
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>

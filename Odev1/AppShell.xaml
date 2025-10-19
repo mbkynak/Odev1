@@ -1,0 +1,19 @@
+<Shell
+    x:Class="Odev1.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Odev1"
+    Title="Odev1">
+
+    <TabBar>
+        <ShellContent
+            Title="Standart"
+            Icon="calculator.png"
+            ContentTemplate="{DataTemplate local:MainPage}" />
+
+        <ShellContent
+            Title="Bilimsel"
+            Icon="calculator_scientific.png"
+            ContentTemplate="{DataTemplate local:ScientificPage}" />
+    </TabBar>
+</Shell>
